@@ -266,7 +266,7 @@
         "hotels.com": null,
         "agoda": null
       },
-      "fare": "חדר משפחתי (2 מבוגרים + ילדים 7, 10) · ארוחת בוקר · ביטול חינם · 30.11: אתר ההזמנות של המלון (dirs21) הציג בדיקת אבטחה של Cloudflare ולא נבדק; Booking.com: \"This property is unavailable on our site for your dates\"; Agoda: החיפוש החזיר \"There was a problem completing your search\" (גם בחיפוש רגיל דרך הטופס) – לא נבדק; Hotels.com: לא נטען (429/502).",
+      "fare": "חדר משפחתי (2 מבוגרים + ילדים 7, 10) · ארוחת בוקר · ביטול חינם · 1.12: אתר ההזמנות של המלון (dirs21) הציג בדיקת אבטחה של Cloudflare ולא נבדק; Booking.com: \"This property is unavailable on our site for your dates\"; Agoda: \"Sold out on your dates!\"; Hotels.com: לא נטען (429 / upstream request failed) – דילגנו.",
       "link": "https://reservation.one.dirs21.de/dimas-hotelde/result?&sets=%5B%7B%22occupancy%22%3A%7B%22adultCount%22%3A2%2C%22children%22%3A%5B7%2C10%5D%7D%2C%22uuid%22%3A%22%22%7D%5D&range=2027-08-15,2027-08-19&show_results=true"
     },
     "singen": {
@@ -346,10 +346,10 @@
         "hotels.com": null,
         "agoda": null
       },
-      "fare": "2 חדרים (חדר ל־3 + חדר ל־2) · ארוחת בוקר · ביטול חינם · 30.11: אין זמינות ב־Booking.com; אתר IHG חוסם, Agoda ו־Hotels.com לא נבדקו",
-      "note": "30.11: Booking.com (2 חדרים, 2 מבוגרים + ילדים 3, 7, 10): \"This property is unavailable on our site for your dates\". אתר IHG: Access Denied (חסימה של בדיקה אוטומטית); Agoda: החיפוש החזיר \"There was a problem completing your search\" (גם בחיפוש רגיל דרך הטופס) – לא נבדק; Hotels.com: לא נטען (429/502). ההיסטוריה נשארה כמו שהיא.",
+      "fare": "2 חדרים (חדר ל־3 + חדר ל־2) · ארוחת בוקר · ביטול חינם · 1.12: אין זמינות ב־Booking.com וב־Agoda; אתר IHG חוסם; Hotels.com לא נטען",
+      "note": "1.12 (2 חדרים, 2 מבוגרים + ילדים 3, 7, 10): Booking.com: \"This property is unavailable on our site for your dates\"; Agoda: \"Sold out on your dates!\"; אתר IHG: Access Denied (חסימה של בדיקה אוטומטית); Hotels.com: לא נטען (429 / upstream request failed) – דילגנו. ההיסטוריה נשארה כמו שהיא.",
       "link": "https://www.ihg.com/holidayinnexpress/hotels/gb/en/singen/zqasg/hoteldetail",
-      "error": "אין היום מחיר ל־2 חדרים (3+2): ב־Booking.com המלון לא זמין, אתר IHG חוסם בדיקה, Agoda ו־Hotels.com לא נבדקו"
+      "error": "אין היום מחיר ל־2 חדרים (3+2): המלון לא זמין ב־Booking.com וב־Agoda, אתר IHG חוסם בדיקה, Hotels.com לא נטען"
     },
     "titisee": {
       "history": [],
@@ -362,8 +362,8 @@
         "agoda": null
       },
       "exact": false,
-      "fare": "⚠️ אין חדר תואם: חיפשנו חדר משפחה אחד ל־5 (2 מבוגרים + ילדים 3, 7, 10) · ארוחת בוקר · ביטול חינם. 30.11: אין חדר כזה פנוי באתר מריטים וב־Booking.com",
-      "note": "30.11: באתר מריטים אין זמינות לחדר אחד ל־2+3 בלילות 21–27.8 (20.8 ב־424€ ו־28.8 ב־426€ פתוחים). Booking.com: \"This property is unavailable on our site for your dates\"; Agoda: החיפוש החזיר \"There was a problem completing your search\" (גם בחיפוש רגיל דרך הטופס) – לא נבדק; Hotels.com: לא נטען (429/502). ההצעה החלופית (other_room) היא מ־23.11 ולא נבדקה מחדש היום. מס עירוני 4€ לאדם ללילה לא כלול.",
+      "fare": "⚠️ אין חדר תואם: חיפשנו חדר משפחה אחד ל־5 (2 מבוגרים + ילדים 3, 7, 10) · ארוחת בוקר · ביטול חינם. 1.12: אין חדר כזה פנוי באתר מריטים, ב־Booking.com וב־Agoda",
+      "note": "1.12: באתר מריטים אין זמינות לחדר אחד ל־2+3 בלילות 21–27.8 (20.8 ב־424€ ו־28.8 ב־426€ פתוחים). Booking.com: \"This property is unavailable on our site for your dates\"; Agoda: \"Sold out on your dates!\"; Hotels.com: לא נטען (429 / upstream request failed) – דילגנו. ההצעה החלופית (other_room) היא מ־23.11 ולא נבדקה מחדש היום. מס עירוני 4€ לאדם ללילה לא כלול.",
       "link": "https://reservations.maritim.com/titisee-hotel/book/accommodations?adults=2&childage=3,7,10&children=3&datein=08/21/2027&dateout=08/28/2027&domain=www.maritim.com",
       "other_room": {
         "d": "2026-11-23",
@@ -372,7 +372,7 @@
         "eur": 4508.98,
         "room": "2 חדרים Superior זוגיים עם מרפסת ונוף לאגם (ארוחת בוקר, ביטול חינם עד 14.8.2027) – לא חדר משפחה אחד ל־5"
       },
-      "error": "אין היום חדר משפחה ל־5 פנוי: לא באתר מריטים ולא ב־Booking.com; Agoda ו־Hotels.com לא נבדקו"
+      "error": "אין היום חדר משפחה ל־5 פנוי: לא באתר מריטים, לא ב־Booking.com ולא ב־Agoda; Hotels.com לא נטען"
     },
     "frankfurt": {
       "history": [
@@ -651,6 +651,12 @@
           "p": 743,
           "src": "hrewards.com",
           "eur": 205
+        },
+        {
+          "d": "2026-12-01",
+          "p": 739,
+          "src": "hrewards.com",
+          "eur": 205
         }
       ],
       "name": "✈️ <bdi>Zleep Hotel Frankfurt Airport</bdi> (לילה)",
@@ -677,13 +683,13 @@
         }
       ],
       "quotes": {
-        "hotel": 743,
+        "hotel": 739,
         "booking.com": null,
         "hotels.com": null,
         "agoda": null
       },
-      "note": "30.11 באתר המלון (H Rewards), תעריף \"Smart Special incl. breakfast\" (ביטול חינם עד 3 ימים לפני ההגעה), מחיר ללא חברות: Apartment ל־3 (מבוגר + ילדים 3, 7) 130€ + Standard Double or Twin ל־2 (מבוגר + ילד 10) 75€ = 205€, כולל מע״מ ומיסים. Flex עם ארוחת בוקר (ביטול עד 18:00 ביום ההגעה): 150€ + 85€. בחיפוש של 2 חדרים נשאר רק חדר Apartment אחד. Booking.com (2 חדרים, 2 מבוגרים + ילדים 3, 7, 10): \"This property is unavailable on our site for your dates\"; Agoda: החיפוש החזיר \"There was a problem completing your search\" (גם בחיפוש רגיל דרך הטופס) – לא נבדק; Hotels.com: לא נטען (429/502). שער ECB 3.6261 (27.11, האחרון שפורסם)."
+      "note": "1.12 באתר המלון (H Rewards), תעריף \"Smart Special incl. breakfast\" (ביטול חינם עד 3 ימים לפני ההגעה), מחיר ללא חברות: Apartment ל־3 (מבוגר + ילדים 3, 7) 130€ + Standard Double or Twin ל־2 (מבוגר + ילד 10) 75€ = 205€, כולל מע״מ ומיסים (נבדק כ־2 חיפושים של חדר אחד; נשארו 1–2 חדרי Apartment בלבד). Flex עם ארוחת בוקר (ביטול עד 18:00 ביום ההגעה): 150€ + 85€. Booking.com: \"This property is unavailable on our site for your dates\"; Agoda: מציע רק 2 חדרי משפחה (Standard family) עם ארוחת בוקר וביטול חינם ב־145€ לחדר ללילה לפני מסים – לא הוצג מחיר כולל מסים, ולכן לא נרשם; Hotels.com: לא נטען (429 / upstream request failed) – דילגנו. שער ECB 3.6069 (30.11)."
     }
   },
-  "checked": "2026-11-30T14:01:55.080Z"
+  "checked": "2026-12-01T05:22:15.000Z"
 }

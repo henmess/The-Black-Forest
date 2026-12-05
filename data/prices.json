@@ -281,7 +281,7 @@
         "hotels.com": null,
         "agoda": null
       },
-      "fare": "חדר משפחתי (2 מבוגרים + ילדים 7, 10) · ארוחת בוקר · ביטול חינם · 4.12: אתר ההזמנות של המלון (dirs21) הציג בדיקת אבטחה של Cloudflare ולא נבדק; Booking.com: \"This property is unavailable on our site for your dates\"; Agoda: \"Sold out on your dates!\"; Hotels.com: לא נטען (upstream request failed) – דילגנו.",
+      "fare": "חדר משפחתי (2 מבוגרים + ילדים 7, 10) · ארוחת בוקר · ביטול חינם · 5.12: אתר ההזמנות של המלון (dirs21) הציג בדיקת אבטחה של Cloudflare ולא נבדק; Booking.com: \"This property is unavailable on our site for your dates\"; Agoda: \"Our last room is already booked\" (גם ברישום הישן של המלון: \"We're sold out for your dates\"); Hotels.com: לא נטען (429 / upstream request failed) – דילגנו.",
       "link": "https://reservation.one.dirs21.de/dimas-hotelde/result?&sets=%5B%7B%22occupancy%22%3A%7B%22adultCount%22%3A2%2C%22children%22%3A%5B7%2C10%5D%7D%2C%22uuid%22%3A%22%22%7D%5D&range=2027-08-15,2027-08-19&show_results=true"
     },
     "singen": {
@@ -361,8 +361,8 @@
         "hotels.com": null,
         "agoda": null
       },
-      "fare": "2 חדרים (חדר ל־3 + חדר ל־2) · ארוחת בוקר · ביטול חינם · 4.12: אין זמינות ב־Booking.com וב־Agoda; אתר IHG חוסם; Hotels.com לא נטען",
-      "note": "4.12 (2 חדרים, 2 מבוגרים + ילדים 3, 7, 10): Booking.com: \"This property is unavailable on our site for your dates\"; אתר IHG: Access Denied (חסימה של בדיקה אוטומטית); Agoda: \"Sold out on your dates!\"; Hotels.com: לא נטען (upstream request failed) – דילגנו. ההיסטוריה נשארה כמו שהיא.",
+      "fare": "2 חדרים (חדר ל־3 + חדר ל־2) · ארוחת בוקר · ביטול חינם · 5.12: אין זמינות ב־Booking.com וב־Agoda; אתר IHG חוסם; Hotels.com לא נטען",
+      "note": "5.12 (2 חדרים, 2 מבוגרים + ילדים 3, 7, 10): Booking.com: \"This property is unavailable on our site for your dates\"; אתר IHG: Access Denied (חסימה של בדיקה אוטומטית); Agoda: \"Looks like we're sold out\" / \"Our last room is already booked\"; Hotels.com: לא נטען (429 / upstream request failed) – דילגנו. ההיסטוריה נשארה כמו שהיא.",
       "link": "https://www.ihg.com/holidayinnexpress/hotels/gb/en/singen/zqasg/hoteldetail",
       "error": "אין היום מחיר ל־2 חדרים (3+2): אתר IHG חוסם בדיקה, Booking.com ו־Agoda: אין זמינות לתאריכים, Hotels.com לא נטען"
     },
@@ -377,8 +377,8 @@
         "agoda": null
       },
       "exact": false,
-      "fare": "⚠️ אין חדר תואם: חיפשנו חדר משפחה אחד ל־5 (2 מבוגרים + ילדים 3, 7, 10) · ארוחת בוקר · ביטול חינם. 4.12: אין חדר כזה פנוי באתר מריטים, ב־Booking.com וב־Agoda",
-      "note": "4.12: באתר מריטים אין זמינות לחדר אחד ל־2+3 בלילות 21–27.8 (20.8 ב־424€ ו־28.8 ב־426€ פתוחים). Booking.com: \"This property is unavailable on our site for your dates\"; Agoda: \"Sold out on your dates!\"; Hotels.com: לא נטען (upstream request failed) – דילגנו. ההצעה החלופית (other_room) היא מ־23.11 ולא נבדקה מחדש היום. מס עירוני 4€ לאדם ללילה לא כלול.",
+      "fare": "⚠️ אין חדר תואם: חיפשנו חדר משפחה אחד ל־5 (2 מבוגרים + ילדים 3, 7, 10) · ארוחת בוקר · ביטול חינם. 5.12: אין חדר כזה פנוי באתר מריטים, ב־Booking.com וב־Agoda",
+      "note": "5.12: באתר מריטים אין זמינות לחדר אחד ל־2+3 בלילות 21–27.8 (20.8 ב־424€ ו־28.8 ב־426€ פתוחים). Booking.com: \"This property is unavailable on our site for your dates\"; Agoda: \"Sold out!\"; Hotels.com: לא נטען (429 / upstream request failed) – דילגנו. ההצעה החלופית (other_room) היא מ־23.11 ולא נבדקה מחדש היום. מס עירוני 4€ לאדם ללילה לא כלול.",
       "link": "https://reservations.maritim.com/titisee-hotel/book/accommodations?adults=2&childage=3,7,10&children=3&datein=08/21/2027&dateout=08/28/2027&domain=www.maritim.com",
       "other_room": {
         "d": "2026-11-23",
@@ -690,6 +690,12 @@
           "p": 725,
           "src": "hrewards.com",
           "eur": 205
+        },
+        {
+          "d": "2026-12-05",
+          "p": 728,
+          "src": "hrewards.com",
+          "eur": 205
         }
       ],
       "name": "✈️ <bdi>Zleep Hotel Frankfurt Airport</bdi> (לילה)",
@@ -716,13 +722,13 @@
         }
       ],
       "quotes": {
-        "hotel": 725,
+        "hotel": 728,
         "booking.com": null,
         "hotels.com": null,
         "agoda": null
       },
-      "note": "4.12 באתר המלון (H Rewards), תעריף \"Smart Special incl. breakfast\" (ביטול חינם עד 3 ימים לפני ההגעה), מחיר ללא חברות: Apartment ל־3 (מבוגר + ילדים 3, 7) 130€ + Standard Double or Twin ל־2 (מבוגר + ילד 10) 75€ = 205€, כולל מע״מ ומיסים (החדר השני נבדק בחיפוש נפרד של חדר אחד, כי בחיפוש של 2 חדרים חדר Standard לא מוצע לחדר הראשון; נשארו 2 חדרי Apartment). Flex עם ארוחת בוקר (ביטול עד 18:00 ביום ההגעה): 150€ + 85€ = 235€. Booking.com: \"This property is unavailable on our site for your dates\"; Agoda: המלון מופיע כזמין (מ־107€ ללילה לפני מיסים) אבל דף המלון עם סוגי החדרים והתנאים לא נפתח (החיפוש נכשל שוב ושוב: \"There was a problem completing your search\") – אין מחיר תואם; Hotels.com: לא נטען (upstream request failed) – דילגנו. שער ECB 3.5370 (3.12)."
+      "note": "5.12 באתר המלון (H Rewards), תעריף \"Smart Special incl. breakfast\" (ביטול חינם עד 3 ימים לפני ההגעה), מחיר ללא חברות: Apartment ל־3 (מבוגר + ילדים 3, 7) 130€ + Standard Double or Twin ל־2 (מבוגר + ילד 10) 75€ = 205€, כולל מע״מ ומיסים (החדר השני נבדק בחיפוש נפרד של חדר אחד, כי בחיפוש של 2 חדרים חדר Standard לא מוצע לחדר הראשון). Flex עם ארוחת בוקר (ביטול עד 18:00 ביום ההגעה): 150€ + 85€ = 235€. Booking.com: \"This property is unavailable on our site for your dates\"; Agoda: \"Sold out! Our last room is already booked\" ל־2 חדרים; Hotels.com: לא נטען (429 / upstream request failed) – דילגנו. שער ECB 3.5488 (4.12)."
     }
   },
-  "checked": "2026-12-04T05:27:25.000Z"
+  "checked": "2026-12-05T05:19:30.000Z"
 }

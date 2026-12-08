@@ -714,6 +714,12 @@
           "p": 728,
           "src": "hrewards.com",
           "eur": 205
+        },
+        {
+          "d": "2026-12-08",
+          "p": 734,
+          "src": "hrewards.com",
+          "eur": 205
         }
       ],
       "name": "✈️ <bdi>Zleep Hotel Frankfurt Airport</bdi> (לילה)",
@@ -740,13 +746,13 @@
         }
       ],
       "quotes": {
-        "hotel": 728,
+        "hotel": 734,
         "booking.com": null,
         "hotels.com": null,
         "agoda": null
       },
-      "note": "7.12 באתר המלון (H Rewards), תעריף \"Smart Special incl. breakfast\" (ביטול חינם עד 3 ימים לפני ההגעה), מחיר ללא חברות: Apartment ל־3 (מבוגר + ילדים 3, 7) 130€ + Standard Double or Twin ל־2 (מבוגר + ילד 10) 75€ = 205€, כולל מע״מ ומיסים (החדר השני נבדק בחיפוש נפרד של חדר אחד, כי בחיפוש של 2 חדרים חדר Standard לא מוצע לחדר הראשון). Flex עם ארוחת בוקר (ביטול עד 18:00 ביום ההגעה): 150€ + 85€ = 235€. Agoda: \"Sold out! Our last room is already booked\" ל־2 חדרים; Booking.com: חסם את הבדיקה (403 robot); Hotels.com: לא נטען (upstream request failed) – דילגנו. שער ECB 3.5488 (4.12)."
+      "note": "8.12 באתר המלון (H Rewards), תעריף \"Smart Special incl. breakfast\" (ביטול חינם עד 3 ימים לפני ההגעה), מחיר ללא חברות: Apartment ל־3 (מבוגר + ילדים 3, 7) 130€ + Standard Double or Twin ל־2 (מבוגר + ילד 10) 75€ = 205€, כולל מע״מ ומיסים (החדר השני נבדק בחיפוש נפרד של חדר אחד, כי בחיפוש של 2 חדרים חדר Standard לא מוצע לחדר הראשון). Booking.com: המלון \"Unavailable on our site for your selected dates\". שער ECB 3.5820 (7.12)."
     }
   },
-  "checked": "2026-12-07T13:52:45.664Z"
+  "checked": "2026-12-08T05:02:16.000Z"
 }

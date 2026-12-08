@@ -267,14 +267,18 @@
           "d": "2026-12-05",
           "p": 17674,
           "src": "google-flights"
+        },
+        {
+          "d": "2026-12-08",
+          "p": 17550,
+          "src": "google-flights"
         }
       ],
       "name": "✈️ טיסות אל על LY357 / LY358",
       "paid": 10528,
       "exact": true,
       "fare": "המחיר באתר אל על לתעריף הזול לכל 5 הנוסעים",
-      "link": "https://www.google.com/travel/flights?hl=en&gl=il&curr=ILS&tfs=CBwQAhoiEgoyMDI3LTA4LTE1MgJMWWoHCAESA1RMVnIHCAESA0ZSQRoiEgoyMDI3LTA4LTI5MgJMWWoHCAESA0ZSQXIHCAESA1RMVkABQAFAAkACQAJIAXABmAEB&tfu=EgIIAQ",
-      "error": "no flight price in results"
+      "link": "https://www.google.com/travel/flights?hl=en&gl=il&curr=ILS&tfs=CBwQAhoiEgoyMDI3LTA4LTE1MgJMWWoHCAESA1RMVnIHCAESA0ZSQRoiEgoyMDI3LTA4LTI5MgJMWWoHCAESA0ZSQXIHCAESA1RMVkABQAFAAkACQAJIAXABmAEB&tfu=EgIIAQ"
     },
     "rust": {
       "history": [],
@@ -759,5 +763,5 @@
       "note": "8.12 באתר המלון (H Rewards), תעריף \"Smart Special incl. breakfast\" (ביטול חינם עד 3 ימים לפני ההגעה), מחיר ללא חברות: Apartment ל־3 (מבוגר + ילדים 3, 7) 130€ + Standard Double or Twin ל־2 (מבוגר + ילד 10) 75€ = 205€, כולל מע״מ ומיסים (החדר השני נבדק בחיפוש נפרד של חדר אחד, כי בחיפוש של 2 חדרים חדר Standard לא מוצע לחדר הראשון). Agoda: 2 חדרי Standard family (עד 3 מבוגרים כל אחד) עם ארוחת בוקר וביטול חינם עד 25.8.2027 ב־145€ ללילה \"לפני מיסים\" – הסכום הכולל עם המיסים לא מוצג, ולכן לא נרשם כמחיר (אם המס הוא רק מע״מ 7% זה בערך 155€ ≈ ₪556 – כדאי לבדוק ידנית). Booking.com: \"Unavailable on our site for your selected dates\". Hotels.com: לא נטען (upstream request failed). שער ECB 3.5820 (7.12)."
     }
   },
-  "checked": "2026-12-08T05:21:02.000Z"
+  "checked": "2026-12-08T14:41:33.730Z"
 }

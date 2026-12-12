@@ -299,14 +299,14 @@
       "history": [],
       "name": "🎢 <bdi>DiMas Hotel Ettenheim-Rust</bdi> (4 לילות)",
       "paid": 3421,
-      "error": "אין היום מחיר לחדר משפחתי (2+2): אתר ההזמנות של המלון ו־Booking.com חסמו את הבדיקה, ב־Agoda אזל המלאי לתאריכים, Hotels.com לא נטען",
+      "error": "אין היום מחיר לחדר משפחתי (2+2): אתר ההזמנות של המלון חסם את הבדיקה, ב־Booking.com וב־Agoda המלון לא זמין לתאריכים, Hotels.com לא נטען",
       "quotes": {
         "hotel": null,
         "booking.com": null,
         "hotels.com": null,
         "agoda": null
       },
-      "fare": "חדר משפחתי (2 מבוגרים + ילדים 7, 10) · ארוחת בוקר · ביטול חינם · 11.12: אתר ההזמנות של המלון (dirs21) הציג בדיקת אבטחה של Cloudflare ולא נבדק; Booking.com: \"403 – detected as a robot\" (דילגנו, לא עקפנו); Hotels.com: לא נטען (upstream request failed); Agoda: \"Sold out! Our last room is already booked\".",
+      "fare": "חדר משפחתי (2 מבוגרים + ילדים 7, 10) · ארוחת בוקר · ביטול חינם · 12.12: אתר ההזמנות של המלון (dirs21) הציג בדיקת אבטחה של Cloudflare ולא נבדק; Booking.com: \"This property is unavailable on our site for your dates\"; Hotels.com: לא נטען (upstream request failed / 429); Agoda: \"Sold out! Our last room is already booked\".",
       "link": "https://reservation.one.dirs21.de/dimas-hotelde/result?&sets=%5B%7B%22occupancy%22%3A%7B%22adultCount%22%3A2%2C%22children%22%3A%5B7%2C10%5D%7D%2C%22uuid%22%3A%22%22%7D%5D&range=2027-08-15,2027-08-19&show_results=true"
     },
     "singen": {
@@ -393,7 +393,7 @@
         "agoda": null
       },
       "fare": "2 חדרים (חדר ל־3 + חדר ל־2) · ארוחת בוקר · ביטול חינם · דרך Booking.com (אתר IHG חוסם בדיקה אוטומטית)",
-      "note": "11.12: אתר IHG: Access Denied (חסימה של בדיקה אוטומטית); Booking.com: \"403 – detected as a robot\" (דילגנו, לא עקפנו); Hotels.com: לא נטען (upstream request failed); Agoda (2 חדרים, 2 מבוגרים + ילדים 3, 7, 10): \"Sold out! Our last room is already booked\". המחיר האחרון שנרשם: 8.12 ב־Booking.com 479.36€ כולל מע״מ (מס ספא לא כלול).",
+      "note": "12.12: אתר IHG: Access Denied (חסימה של בדיקה אוטומטית); Booking.com: \"403 – detected as a robot\" (דילגנו, לא עקפנו); Hotels.com: לא נטען (upstream request failed / 429); Agoda (2 חדרים, 2 מבוגרים + ילדים 3, 7, 10): \"Sold out! Our last room is already booked\". המחיר האחרון שנרשם: 8.12 ב־Booking.com 479.36€ כולל מע״מ (מס ספא לא כלול).",
       "link": "https://www.booking.com/hotel/de/express-by-holiday-inn-singen.html?checkin=2027-08-19&checkout=2027-08-21&group_adults=2&group_children=3&age=3&age=7&age=10&no_rooms=2",
       "error": "אין היום מחיר תואם: אתר IHG ו־Booking.com חסמו את הבדיקה, ב־Agoda אזל המלאי לתאריכים, Hotels.com לא נטען"
     },
@@ -408,15 +408,15 @@
         "agoda": null
       },
       "exact": false,
-      "fare": "⚠️ אין חדר תואם: חיפשנו חדר משפחה אחד ל־5 (2 מבוגרים + ילדים 3, 7, 10) · ארוחת בוקר · ביטול חינם. 11.12: אין חדר כזה פנוי באתר מריטים וב־Agoda; Booking.com חסם בדיקה",
-      "note": "11.12: באתר מריטים אין זמינות לחדר אחד ל־2+3 בלילות 21–27.8 (20.8 ו־28.8 ב־424€ פתוחים). Agoda: \"Sold out! Our last room is already booked\"; Booking.com: \"403 – detected as a robot\" (דילגנו, לא עקפנו); Hotels.com: לא נטען (upstream request failed). ה־other_room הוא מ־8.12 (Booking.com, 2 חדרים). מס עירוני 4€ לאדם ללילה לא כלול.",
+      "fare": "⚠️ אין חדר תואם: חיפשנו חדר משפחה אחד ל־5 (2 מבוגרים + ילדים 3, 7, 10) · ארוחת בוקר · ביטול חינם. 12.12: אין חדר כזה פנוי באתר מריטים וב־Agoda; Booking.com חסם בדיקה",
+      "note": "12.12: באתר מריטים אין זמינות לחדר אחד ל־2+3 בלילות 21–27.8 (20.8 ו־28.8 ב־424€ פתוחים), אבל יש חדרים קטנים יותר (ה־other_room הוא 2 חדרים מאתר מריטים, ללא הנחת חברים). Agoda: \"Sold out! Our last room is already booked\"; Booking.com: \"403 – detected as a robot\" (דילגנו, לא עקפנו); Hotels.com: לא נטען (upstream request failed / 429). מס עירוני 4€ לאדם ללילה (2027) לא כלול. שער ECB 3.5935 (11.12).",
       "link": "https://reservations.maritim.com/titisee-hotel/book/accommodations?adults=2&childage=3,7,10&children=3&datein=08/21/2027&dateout=08/28/2027&domain=www.maritim.com",
       "other_room": {
-        "d": "2026-12-08",
-        "p": 13725,
-        "src": "booking.com",
-        "eur": 3831.67,
-        "room": "2 חדרים: Superior זוגי עם מרפסת ונוף לאגם (תעריף ל־3) 2,089€ + Classic זוגי/טווין (עד 2) 1,492€ = 3,581€ + מע״מ 7% (ארוחת בוקר, ביטול חינם עד 14.8.2027) – לא חדר משפחה אחד ל־5"
+        "d": "2026-12-12",
+        "p": 13510,
+        "src": "maritim.com",
+        "eur": 3759.63,
+        "room": "2 חדרים באתר מריטים, תעריף Stay Longer and Save incl. Breakfast (ביטול חינם עד 7 ימים לפני ההגעה): Superior Double (מבוגר + ילדים 3, 7) 286.51€ ללילה + Classic Double (מבוגר + ילד 10) 250.58€ ללילה = 537.09€ × 7 = 3,759.63€ כולל מע״מ – לא חדר משפחה אחד ל־5"
       },
       "error": "אין היום חדר משפחה ל־5 פנוי: לא באתר מריטים ולא ב־Agoda; Booking.com חסם בדיקה, Hotels.com לא נטען"
     },
@@ -763,6 +763,12 @@
           "p": 731,
           "src": "hrewards.com",
           "eur": 205
+        },
+        {
+          "d": "2026-12-12",
+          "p": 737,
+          "src": "hrewards.com",
+          "eur": 205
         }
       ],
       "name": "✈️ <bdi>Zleep Hotel Frankfurt Airport</bdi> (לילה)",
@@ -789,13 +795,13 @@
         }
       ],
       "quotes": {
-        "hotel": 731,
+        "hotel": 737,
         "booking.com": null,
         "hotels.com": null,
         "agoda": null
       },
-      "note": "11.12 באתר המלון (H Rewards), תעריף \"Smart Special incl. breakfast\" (ביטול חינם עד 3 ימים לפני ההגעה), מחיר ללא חברות: Apartment ל־3 (מבוגר + ילדים 3, 7) 130€ + Standard Double or Twin ל־2 (מבוגר + ילד 10) 75€ = 205€, כולל מע״מ ומיסים (כל חדר נבדק בחיפוש נפרד של חדר אחד, כי בחיפוש של 2 חדרים חדר Standard לא מוצע לחדר הראשון). Agoda: \"Sold out! Our last room is already booked\"; Booking.com: \"403 – detected as a robot\" (דילגנו, לא עקפנו); Hotels.com: לא נטען (upstream request failed). שער ECB 3.5635 (10.12)."
+      "note": "12.12 באתר המלון (H Rewards), תעריף \"Smart Special incl. breakfast\" (ביטול חינם עד 3 ימים לפני ההגעה), מחיר ללא חברות: Apartment ל־3 (מבוגר + ילדים 3, 7) 130€ + Standard Double or Twin ל־2 (מבוגר + ילד 10) 75€ = 205€, כולל מע״מ ומיסים (כל חדר נבדק בחיפוש נפרד של חדר אחד). Agoda: מציע רק 2 חדרים זהים – 2 חדרי משפחה ב־145€ לחדר ללילה לפני מיסים (יקר יותר, הסכום הכולל עם מיסים לא הוצג) או 2 חדרי Double/Twin שחורגים מהתפוסה; Booking.com: \"403 – detected as a robot\" (דילגנו, לא עקפנו); Hotels.com: לא נטען (upstream request failed / 429). שער ECB 3.5935 (11.12)."
     }
   },
-  "checked": "2026-12-11T19:53:09.918Z"
+  "checked": "2026-12-12T05:21:27.827Z"
 }

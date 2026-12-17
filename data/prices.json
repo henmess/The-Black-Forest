@@ -318,7 +318,8 @@
       "paid": 10528,
       "exact": true,
       "fare": "המחיר באתר אל על לתעריף הזול לכל 5 הנוסעים",
-      "link": "https://www.google.com/travel/flights?hl=en&gl=il&curr=ILS&tfs=CBwQAhoiEgoyMDI3LTA4LTE1MgJMWWoHCAESA1RMVnIHCAESA0ZSQRoiEgoyMDI3LTA4LTI5MgJMWWoHCAESA0ZSQXIHCAESA1RMVkABQAFAAkACQAJIAXABmAEB&tfu=EgIIAQ"
+      "link": "https://www.google.com/travel/flights?hl=en&gl=il&curr=ILS&tfs=CBwQAhoiEgoyMDI3LTA4LTE1MgJMWWoHCAESA1RMVnIHCAESA0ZSQRoiEgoyMDI3LTA4LTI5MgJMWWoHCAESA0ZSQXIHCAESA1RMVkABQAFAAkACQAJIAXABmAEB&tfu=EgIIAQ",
+      "error": "no flight price in results"
     },
     "rust": {
       "history": [],
@@ -863,5 +864,5 @@
       "note": "17.12 באתר המלון (H Rewards), תעריף \"Smart Special incl. breakfast\" (ביטול חינם עד 3 ימים לפני ההגעה), מחיר ללא חברות: Apartment ל־3 (מבוגר + ילדים 3, 7) 130€ + Standard Double or Twin ל־2 (מבוגר + ילד 10) 75€ = 205€, כולל מע״מ ומיסים (כל חדר נבדק בחיפוש נפרד של חדר אחד). Booking.com (2 חדרים, 2 מבוגרים + ילדים 3, 7, 10): \"This property is unavailable on our site for your dates\". Agoda: 2 חדרי משפחה (Standard family, עד 3) עם ארוחת בוקר וביטול חינם החל מ־USD 155 ללילה לפני מסים; לא הצלחתי לקרוא סכום כולל ב־EUR, ולכן לא נרשם (בכל מקרה יקר יותר מאתר המלון). Hotels.com: לא נטען. שער ECB 3.6166 (16.12)."
     }
   },
-  "checked": "2026-12-17T05:12:00.000Z"
+  "checked": "2026-12-17T10:10:28.875Z"
 }

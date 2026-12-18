@@ -332,7 +332,7 @@
         "hotels.com": null,
         "agoda": null
       },
-      "fare": "חדר משפחתי (2 מבוגרים + ילדים 7, 10) · ארוחת בוקר · ביטול חינם · 17.12: אתר ההזמנות של המלון (dirs21) הציג בדיקת אבטחה של Cloudflare (\"Just a moment...\") ולא נבדק; Booking.com: \"This property is unavailable on our site for your dates\"; Agoda: \"Sold out on your dates!\"; Hotels.com: לא נטען (upstream request failed).",
+      "fare": "חדר משפחתי (2 מבוגרים + ילדים 7, 10) · ארוחת בוקר · ביטול חינם · 18.12: אתר ההזמנות של המלון (dirs21) הציג בדיקת אבטחה של Cloudflare (\"Just a moment...\") ולא נבדק; Booking.com: \"This property is unavailable on our site for your dates\"; Agoda: \"Sold out on your dates!\"; Hotels.com: לא נטען (upstream request failed).",
       "link": "https://reservation.one.dirs21.de/dimas-hotelde/result?&sets=%5B%7B%22occupancy%22%3A%7B%22adultCount%22%3A2%2C%22children%22%3A%5B7%2C10%5D%7D%2C%22uuid%22%3A%22%22%7D%5D&range=2027-08-15,2027-08-19&show_results=true"
     },
     "singen": {
@@ -420,13 +420,14 @@
       "paid": 1505,
       "quotes": {
         "hotel": null,
-        "booking.com": 1757,
+        "booking.com": null,
         "hotels.com": null,
         "agoda": null
       },
       "fare": "2 חדרים (חדר ל־3 + חדר ל־2) · ארוחת בוקר · ביטול חינם · דרך Booking.com (האתר של IHG חוסם בדיקה אוטומטית)",
-      "note": "17.12 ב־Booking.com (2 חדרים, 2 מבוגרים + ילדים 3, 7, 10), תעריף Flexible + Breakfast (ביטול חינם עד 12.8.2027, תשלום במלון): Standard Queen Room with Sofa Bed - Disability Access (עד 3 אנשים) 289€ + Standard Room (עד 2 אנשים) 165€ = 454€ ל־2 לילות לפני מע״מ; Booking מציג \"Excluded: 7 % VAT, Spa tax\", ולכן עם מע״מ 7%: 485.78€ (מס ספא לא כלול). אתר IHG: Access Denied (חסימה של בדיקה אוטומטית). Agoda: \"Sold out on your dates\" (2 חדרים, 2+3). Hotels.com: לא נטען (upstream request failed). שער ECB 3.6166 (16.12).",
-      "link": "https://www.booking.com/hotel/de/express-by-holiday-inn-singen.html?checkin=2027-08-19&checkout=2027-08-21&group_adults=2&group_children=3&age=3&age=7&age=10&no_rooms=2"
+      "note": "18.12: אתר IHG: Access Denied (חסימה של בדיקה אוטומטית). Booking.com: דף המלון החזיר \"403 Access Forbidden – You have been detected as a robot\", ולכן לא נבדק. Agoda (2 חדרים, 2 מבוגרים + ילדים 3, 7, 10): \"Sold out on your dates!\". Hotels.com: לא נטען (upstream request failed). המחיר האחרון בגרף (17.12, 485.78€ כולל מע״מ 7%, מס ספא לא כלול) הוא מ־Booking.com: Standard Queen Room with Sofa Bed ל־3 + Standard Room ל־2, Flexible + Breakfast.",
+      "link": "https://www.booking.com/hotel/de/express-by-holiday-inn-singen.html?checkin=2027-08-19&checkout=2027-08-21&group_adults=2&group_children=3&age=3&age=7&age=10&no_rooms=2",
+      "error": "אין היום מחיר ל־2 חדרים (3+2): אתר IHG חסם את הבדיקה, Booking.com חסם (זיהוי רובוט), ב־Agoda אין זמינות לתאריכים, Hotels.com לא נטען"
     },
     "titisee": {
       "history": [],
@@ -439,8 +440,8 @@
         "agoda": null
       },
       "exact": false,
-      "fare": "⚠️ אין חדר תואם: חיפשנו חדר משפחה אחד ל־5 (2 מבוגרים + ילדים 3, 7, 10) · ארוחת בוקר · ביטול חינם. 17.12: אין חדר כזה פנוי באתר מריטים, ב־Booking.com וב־Agoda",
-      "note": "17.12: באתר מריטים אין זמינות לחדר אחד ל־2+3 בלילות 21–27.8 (20.8 ב־424€ ו־28.8 ב־424€ פתוחים). Booking.com: \"This property is unavailable on our site for your dates\". Agoda: \"Sold out on your dates!\". Hotels.com: לא נטען (upstream request failed). other_room הוא מ־15.12. מס עירוני 3.50€ (2027: 4€) לאדם ללילה לא כלול באתר מריטים.",
+      "fare": "⚠️ אין חדר תואם: חיפשנו חדר משפחה אחד ל־5 (2 מבוגרים + ילדים 3, 7, 10) · ארוחת בוקר · ביטול חינם. 18.12: אין חדר כזה פנוי באתר מריטים וב־Agoda",
+      "note": "18.12: באתר מריטים אין זמינות לחדר אחד ל־2+3 בלילות 21–27.8 (20.8 ב־424€ ו־28.8 ב־424€ פתוחים). Agoda: \"Sold out on your dates!\". Booking.com: החיפוש לא זיהה את המלון, ובדיקה נוספת לא נעשתה כי Booking.com זיהה את הבדיקה כרובוט (403). Hotels.com: לא נטען (upstream request failed). other_room הוא מ־15.12. מס עירוני 3.50€ (2027: 4€) לאדם ללילה לא כלול באתר מריטים.",
       "link": "https://reservations.maritim.com/titisee-hotel/book/accommodations?adults=2&childage=3,7,10&children=3&datein=08/21/2027&dateout=08/28/2027&domain=www.maritim.com",
       "other_room": {
         "d": "2026-12-15",
@@ -449,7 +450,7 @@
         "eur": 3217,
         "room": "2 חדרים ב־Booking.com (\"Recommended for your group\"): Classic Double or Twin + Superior Double with Balcony and Lake View, ארוחת בוקר + ביטול חינם, 3,217€ ל־7 לילות כולל מע״מ (מס עירוני כנראה לא כלול) – לא חדר משפחה אחד ל־5. באתר מריטים (Stay Longer and Save incl. Breakfast, ללא חברות): Superior Double (מבוגר + ילדים 3, 7) 286.37€ ללילה + Superior Single (מבוגר + ילד 10, עד 2 אנשים) 200.47€ ללילה = 486.84€ × 7 = 3,407.88€ (₪12175)"
       },
-      "error": "אין היום חדר משפחה ל־5 פנוי: לא באתר מריטים, לא ב־Booking.com ולא ב־Agoda; Hotels.com לא נטען"
+      "error": "אין היום חדר משפחה ל־5 פנוי: לא באתר מריטים ולא ב־Agoda; Booking.com חסם את הבדיקה, Hotels.com לא נטען"
     },
     "frankfurt": {
       "history": [
@@ -830,6 +831,12 @@
           "p": 741,
           "src": "hrewards.com",
           "eur": 205
+        },
+        {
+          "d": "2026-12-18",
+          "p": 739,
+          "src": "hrewards.com",
+          "eur": 205
         }
       ],
       "name": "✈️ <bdi>Zleep Hotel Frankfurt Airport</bdi> (לילה)",
@@ -856,13 +863,13 @@
         }
       ],
       "quotes": {
-        "hotel": 741,
+        "hotel": 739,
         "booking.com": null,
         "hotels.com": null,
         "agoda": null
       },
-      "note": "17.12 באתר המלון (H Rewards), תעריף \"Smart Special incl. breakfast\" (ביטול חינם עד 3 ימים לפני ההגעה), מחיר ללא חברות: Apartment ל־3 (מבוגר + ילדים 3, 7) 130€ + Standard Double or Twin ל־2 (מבוגר + ילד 10) 75€ = 205€, כולל מע״מ ומיסים (כל חדר נבדק בחיפוש נפרד של חדר אחד). Booking.com (2 חדרים, 2 מבוגרים + ילדים 3, 7, 10): \"This property is unavailable on our site for your dates\". Agoda: 2 חדרי משפחה (Standard family, עד 3) עם ארוחת בוקר וביטול חינם החל מ־USD 155 ללילה לפני מסים; לא הצלחתי לקרוא סכום כולל ב־EUR, ולכן לא נרשם (בכל מקרה יקר יותר מאתר המלון). Hotels.com: לא נטען. שער ECB 3.6166 (16.12)."
+      "note": "18.12 באתר המלון (H Rewards), תעריף \"Smart Special incl. breakfast\" (ביטול חינם עד 3 ימים לפני ההגעה), מחיר ללא חברות: Apartment ל־3 (מבוגר + ילדים 3, 7) 130€ + Standard Double or Twin ל־2 (מבוגר + ילד 10) 75€ = 205€, כולל מע״מ ומיסים (כל חדר נבדק בחיפוש נפרד של חדר אחד; נשאר Apartment אחד בלבד). Booking.com (2 חדרים, 2 מבוגרים + ילדים 3, 7, 10): \"This property is unavailable on our site for your dates\". Agoda: \"החל מ־\" 107€ לחדר ללילה לפני מסים (2 חדרים = 214€ לפני מסים, יותר מאתר המלון); לא הצלחתי לפתוח את דף המלון כדי לקרוא סכום כולל עם ארוחת בוקר וביטול חינם, ולכן לא נרשם. Hotels.com: לא נטען (upstream request failed). שער ECB 3.6033 (17.12)."
     }
   },
-  "checked": "2026-12-17T10:10:28.875Z"
+  "checked": "2026-12-18T05:06:40.000Z"
 }

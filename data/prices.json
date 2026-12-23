@@ -337,6 +337,11 @@
           "d": "2026-12-22",
           "p": 19549,
           "src": "google-flights"
+        },
+        {
+          "d": "2026-12-23",
+          "p": 19461,
+          "src": "google-flights"
         }
       ],
       "name": "✈️ טיסות אל על LY357 / LY358",
@@ -948,5 +953,5 @@
       "note": "23.12 באתר המלון (H Rewards), תעריף \"Smart Special incl. breakfast\" (ביטול חינם עד 3 ימים לפני ההגעה), מחיר ללא חברות: Apartment ל־3 (מבוגר + ילדים 3, 7) 130€ (בחיפוש 2 חדרים; נשאר Apartment אחד) + Standard Double or Twin ל־2 (מבוגר + ילד 10) 75€ (בחיפוש נפרד של חדר אחד) = 205€, כולל מע״מ ומיסים. Booking.com: ברשימת החיפוש (2 חדרים, 2+3) \"This property is unavailable on our site for your dates\". Agoda (דף המלון, הציג USD וגילאי ילדים 0–5): אין צירוף 3+2 עם ארוחת בוקר וביטול חינם; Standard family עם ארוחת בוקר וביטול חינם 176$ ללילה לפני מיסים (2 חדרים משפחה), יקר מאתר המלון; חדר Double עם ארוחת בוקר רק בתעריף ללא החזר. Hotels.com: לא נטען (upstream request failed / 429). שער ECB 3.5820 (22.12)."
     }
   },
-  "checked": "2026-12-23T05:20:00.000Z"
+  "checked": "2026-12-23T10:30:34.889Z"
 }

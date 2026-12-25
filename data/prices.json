@@ -359,14 +359,14 @@
       "history": [],
       "name": "🎢 <bdi>DiMas Hotel Ettenheim-Rust</bdi> (4 לילות)",
       "paid": 3421,
-      "error": "אין היום מחיר לחדר משפחתי (2+2): אתר ההזמנות של המלון חסם את הבדיקה, ב־Booking.com וב־Agoda אין זמינות לתאריכים, Hotels.com לא נטען",
+      "error": "אין היום מחיר לחדר משפחתי (2+2): אתר ההזמנות של המלון חסם את הבדיקה, Booking.com לא מאפשר חיפוש לתאריכים, החיפוש ב־Agoda נכשל ו־Hotels.com לא נטען",
       "quotes": {
         "hotel": null,
         "booking.com": null,
         "hotels.com": null,
         "agoda": null
       },
-      "fare": "חדר משפחתי (2 מבוגרים + ילדים 7, 10) · ארוחת בוקר · ביטול חינם · 24.12: אתר ההזמנות של המלון (dirs21) הציג בדיקת אבטחה של Cloudflare (\"Performing security verification\", 403) ולא נבדק; Booking.com (רשימת חיפוש): \"This property is unavailable on our site for your dates\"; Agoda (חיפוש עם המלון המסומן): \"Sold out on your dates!\"; Hotels.com: לא נטען (upstream request failed / 429).",
+      "fare": "חדר משפחתי (2 מבוגרים + ילדים 7, 10) · ארוחת בוקר · ביטול חינם · 25.12: אתר ההזמנות של המלון (dirs21) הציג בדיקת אבטחה של Cloudflare (\"Performing security verification\", 403) ולא נבדק; Booking.com: האתר מפנה מחדש (301) כל חיפוש לדף בלי תאריכים והרכב (בדף המלון וברשימת החיפוש), כך שאי אפשר לראות מחיר לתאריכים – לא נבדק; Agoda (חיפוש עם המלון המסומן): \"There was a problem completing your search\" (שגיאות 502 בשרת החיפוש, גם אחרי ניסיון חוזר); Hotels.com: לא נטען (upstream request failed / 429).",
       "link": "https://reservation.one.dirs21.de/dimas-hotelde/result?&sets=%5B%7B%22occupancy%22%3A%7B%22adultCount%22%3A2%2C%22children%22%3A%5B7%2C10%5D%7D%2C%22uuid%22%3A%22%22%7D%5D&range=2027-08-15,2027-08-19&show_results=true"
     },
     "singen": {
@@ -483,9 +483,9 @@
         "agoda": null
       },
       "fare": "2 חדרים (חדר ל־3 + חדר ל־2) · ארוחת בוקר · ביטול חינם · דרך Booking.com (האתר של IHG חוסם בדיקה אוטומטית)",
-      "note": "24.12: אתר IHG: Access Denied (403), לא נבדק. Booking.com: דף המלון החזיר חסימת רובוטים (403 \"You have been detected as a robot\") ולא נבדק שוב; ברשימת החיפוש (2 חדרים, 2 מבוגרים + ילדים 3, 7, 10) \"This property is unavailable on our site for your dates\". Agoda (חיפוש עם המלון המסומן, 2 חדרים): \"Sold out on your dates!\". Hotels.com: לא נטען (upstream request failed / 429). המחיר האחרון בהיסטוריה (23.12) מ־Booking.com: 485.78€ כולל מע״מ ל־2 חדרים (3+2), Flexible + Breakfast, ביטול חינם; מס ספא לא כלול.",
+      "note": "25.12: אתר IHG: Access Denied (403), לא נבדק. Booking.com: האתר מפנה מחדש (301) כל חיפוש לדף בלי תאריכים והרכב (בדף המלון וברשימת החיפוש), כך שאי אפשר לראות מחיר לתאריכים – לא נבדק. Agoda (חיפוש עם המלון המסומן): \"There was a problem completing your search\" (שגיאות 502 בשרת החיפוש, גם אחרי ניסיון חוזר). Hotels.com: לא נטען (upstream request failed / 429). המחיר האחרון בהיסטוריה (23.12) מ־Booking.com: 485.78€ כולל מע״מ ל־2 חדרים (3+2), Flexible + Breakfast, ביטול חינם; מס ספא לא כלול.",
       "link": "https://www.booking.com/hotel/de/express-by-holiday-inn-singen.html?checkin=2027-08-19&checkout=2027-08-21&group_adults=2&group_children=3&age=3&age=7&age=10&no_rooms=2",
-      "error": "אין היום מחיר תואם (2 חדרים 3+2): אתר IHG ודף המלון ב־Booking.com חסמו את הבדיקה, ברשימת החיפוש של Booking וב־Agoda המלון לא זמין לתאריכים, Hotels.com לא נטען"
+      "error": "אין היום מחיר תואם (2 חדרים 3+2): אתר IHG חסם את הבדיקה, Booking.com לא מאפשר חיפוש לתאריכים, החיפוש ב־Agoda נכשל ו־Hotels.com לא נטען"
     },
     "titisee": {
       "history": [],
@@ -498,8 +498,8 @@
         "agoda": null
       },
       "exact": false,
-      "fare": "⚠️ אין חדר תואם: חיפשנו חדר משפחה אחד ל־5 (2 מבוגרים + ילדים 3, 7, 10) · ארוחת בוקר · ביטול חינם. 24.12: אין חדר כזה באתר מריטים, ב־Booking.com וב־Agoda",
-      "note": "24.12: באתר מריטים (חדר אחד, 2+3) כל הלילות 21–27.8 מסומנים כלא זמינים (20.8 ב־411€ ו־28.8 ב־424€ פתוחים). Booking.com (רשימת חיפוש, חדר אחד 2+3): \"This property is unavailable on our site for your dates\". Agoda (חיפוש עם המלון המסומן): \"Sold out on your dates!\". Hotels.com: לא נטען (upstream request failed / 429). other_room הוא מ־21.12 (2 חדרים ב־Booking.com). מס עירוני 4€ לאדם ללילה לא כלול.",
+      "fare": "⚠️ אין חדר תואם: חיפשנו חדר משפחה אחד ל־5 (2 מבוגרים + ילדים 3, 7, 10) · ארוחת בוקר · ביטול חינם. 25.12: אין חדר כזה באתר מריטים; ב־Booking.com, Agoda ו־Hotels.com לא ניתן היה לבדוק",
+      "note": "25.12: באתר מריטים (חדר אחד, 2+3) כל הלילות 21–27.8 מסומנים כלא זמינים (20.8 ב־424€ ו־28.8 ב־424€ פתוחים). Booking.com: האתר מפנה מחדש (301) כל חיפוש לדף בלי תאריכים והרכב (בדף המלון וברשימת החיפוש), כך שאי אפשר לראות מחיר לתאריכים – לא נבדק. Agoda (חיפוש עם המלון המסומן): \"There was a problem completing your search\" (שגיאות 502 בשרת החיפוש, גם אחרי ניסיון חוזר). Hotels.com: לא נטען (upstream request failed / 429). other_room הוא מ־21.12 (2 חדרים ב־Booking.com). מס עירוני 4€ לאדם ללילה לא כלול.",
       "link": "https://reservations.maritim.com/titisee-hotel/book/accommodations?adults=2&childage=3,7,10&children=3&datein=08/21/2027&dateout=08/28/2027&domain=www.maritim.com",
       "other_room": {
         "d": "2026-12-21",
@@ -508,7 +508,7 @@
         "eur": 3499.97,
         "room": "2 חדרים ב־Booking.com (\"Enjoy some extra space with 2 rooms\"): Classic Double or Twin (1,514€) + Superior Double with Balcony and Lake View (1,757€) = 3,271€ ל־7 לילות, Flexible + Breakfast, ביטול חינם עד 14.8.2027; לא כולל מע״מ 7% ומס עירוני 4€ לאדם ללילה, כולל מע״מ ≈ 3,499.97€ (₪12428) – לא חדר משפחה אחד ל־5"
       },
-      "error": "אין היום חדר משפחה ל־5 פנוי: לא באתר מריטים, לא ב־Booking.com ולא ב־Agoda; Hotels.com לא נטען"
+      "error": "אין היום חדר משפחה ל־5 פנוי באתר מריטים; Booking.com לא מאפשר חיפוש לתאריכים, החיפוש ב־Agoda נכשל ו־Hotels.com לא נטען"
     },
     "frankfurt": {
       "history": [
@@ -931,6 +931,12 @@
           "p": 724,
           "src": "hrewards.com",
           "eur": 205
+        },
+        {
+          "d": "2026-12-25",
+          "p": 724,
+          "src": "hrewards.com",
+          "eur": 205
         }
       ],
       "name": "✈️ <bdi>Zleep Hotel Frankfurt Airport</bdi> (לילה)",
@@ -962,8 +968,8 @@
         "hotels.com": null,
         "agoda": null
       },
-      "note": "24.12 באתר המלון (H Rewards), תעריף \"Smart Special incl. breakfast\" (ביטול חינם עד 3 ימים לפני ההגעה), מחיר ללא חברות: Apartment ל־3 (מבוגר + ילדים 3, 7) 130€ (בחיפוש 2 חדרים; נשאר Apartment אחד) + Standard Double or Twin ל־2 (מבוגר + ילד 10) 75€ (בחיפוש נפרד של חדר אחד) = 205€, כולל מע״מ ומיסים. Booking.com: ברשימת החיפוש (2 חדרים, 2+3) \"This property is unavailable on our site for your dates\" (דף המלון ב־Booking חוסם בדיקה אוטומטית, 403). Agoda (דף המלון, 2 חדרים, 2+3): \"Sold out! Our last room is already booked\". Hotels.com: לא נטען (upstream request failed / 429). שער ECB 3.5329 (23.12)."
+      "note": "25.12 באתר המלון (H Rewards), תעריף \"Smart Special incl. breakfast\" (ביטול חינם עד 3 ימים לפני ההגעה), מחיר ללא חברות: Apartment ל־3 (מבוגר + ילדים 3, 7) 130€ (בחיפוש 2 חדרים; נשאר Apartment אחד, ה־Standard מסומן שם Unavailable) + Standard Double or Twin ל־2 (מבוגר + ילד 10) 75€ (בחיפוש נפרד של חדר אחד) = 205€, כולל מע״מ ומיסים. Booking.com: האתר מפנה מחדש (301) כל חיפוש לדף בלי תאריכים והרכב (בדף המלון וברשימת החיפוש), כך שאי אפשר לראות מחיר לתאריכים – לא נבדק. Agoda (חיפוש עם המלון המסומן): \"There was a problem completing your search\" (שגיאות 502 בשרת החיפוש, גם אחרי ניסיון חוזר). Hotels.com: לא נטען (upstream request failed / 429). שער ECB 3.5323 (24.12)."
     }
   },
-  "checked": "2026-12-24T10:43:07.732Z"
+  "checked": "2026-12-25T05:07:37.990Z"
 }

@@ -352,6 +352,11 @@
           "d": "2026-12-25",
           "p": 19377,
           "src": "google-flights"
+        },
+        {
+          "d": "2026-12-26",
+          "p": 19380,
+          "src": "google-flights"
         }
       ],
       "name": "✈️ טיסות אל על LY357 / LY358",
@@ -515,7 +520,7 @@
         "d": "2026-12-26",
         "p": 7559,
         "src": "booking.com",
-        "eur": 2140.0,
+        "eur": 2140,
         "room": "חדר אחד ב־Booking.com: Superior Double Room with Balcony and Lake View, תפוסה מקסימלית 2 מבוגרים + 2 ילדים (\"Free stay for 1 of your children (3 years old)\"), Wonderful breakfast included, ביטול חינם עד 14.8.2027: 2,000€ ל־7 לילות לפני מע״מ 7%, כולל מע״מ 2,140€ (₪7559); מס עירוני 4€ לאדם ללילה לא כלול – לא חדר משפחה ל־5 לפי התפוסה הרשומה"
       },
       "error": "אין היום חדר משפחה ל־5: באתר מריטים הלילות לא זמינים, ב־Booking.com החדרים עד 4 אנשים, ב־Agoda המלון לא זמין ו־Hotels.com לא נטען"
@@ -987,5 +992,5 @@
       "note": "26.12 באתר המלון (H Rewards), תעריף \"Smart Special incl. breakfast\" (ביטול חינם עד 3 ימים לפני ההגעה), מחיר ללא חברות: Apartment ל־3 (מבוגר + ילדים 3, 7) 130€ (בחיפוש 2 חדרים; נשאר Apartment אחד, ה־Standard מסומן שם Unavailable) + Standard Double or Twin ל־2 (מבוגר + ילד 10) 75€ (בחיפוש נפרד של חדר אחד) = 205€, כולל מע״מ ומיסים. Booking.com: בחיפוש (2 חדרים, 2+3) המלון מסומן \"Unavailable on our site for your selected dates\". Agoda: רק 2 חדרים מאותו סוג; 2 × Standard family room, Breakfast Included + Free Cancellation = 164€ לחדר לפני מסים (328€ ל־2 החדרים), הסכום כולל מסים לא מוצג ולכן לא נרשם (בכל מקרה יקר מאתר המלון). Hotels.com: לא נטען (upstream request failed / 429). שער ECB 3.5323 (24.12)."
     }
   },
-  "checked": "2026-12-26T05:07:30.187Z"
+  "checked": "2026-12-26T10:22:15.026Z"
 }
